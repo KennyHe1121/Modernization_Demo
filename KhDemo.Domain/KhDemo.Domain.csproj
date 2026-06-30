@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>KhDemo.Domain</RootNamespace>
+    <AssemblyName>KhDemo.Domain</AssemblyName>
+  </PropertyGroup>
+
+</Project>

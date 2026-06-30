@@ -1,0 +1,26 @@
+﻿# Build output
+bin/
+obj/
+
+# IDE output
+.vs/
+.idea/
+*.sln.DotSettings.user
+*.slnLaunch.user
+*.csproj.user
+
+# Node tooling
+node_modules/
+tools/accessibility/node_modules/
+tools/accessibility/.cache/
+
+# Scratch notes
+Untitled.md
+
+# Playwright transient output
+tools/accessibility/playwright-report/
+tools/accessibility/test-results/
+
+# Accessibility reports are intentionally committed.
+!tools/accessibility/results/
+!tools/accessibility/results/**

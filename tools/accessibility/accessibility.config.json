@@ -1,0 +1,40 @@
+﻿{
+  "baseUrl": "http://localhost:5143",
+  "reportFolder": "results",
+  "browsers": [
+    {
+      "label": "chromium",
+      "name": "chromium",
+      "enabled": true
+    },
+    {
+      "label": "firefox",
+      "name": "firefox",
+      "enabled": false
+    },
+    {
+      "label": "edge",
+      "name": "chromium",
+      "channel": "msedge",
+      "enabled": true
+    }
+  ],
+  "routes": [
+    {
+      "label": "home",
+      "path": "/"
+    },
+    {
+      "label": "counter",
+      "path": "/counter",
+      "actions": [
+        {
+          "type": "click",
+          "role": "button",
+          "name": "Click me",
+          "scanLabel": "counter-after-click"
+        }
+      ]
+    }
+  ]
+}

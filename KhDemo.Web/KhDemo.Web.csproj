@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <BlazorDisableThrowNavigationException>true</BlazorDisableThrowNavigationException>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\KhDemo.Application\KhDemo.Application.csproj"/>
+        <ProjectReference Include="..\KhDemo.Infrastructure\KhDemo.Infrastructure.csproj"/>
+    </ItemGroup>
+
+</Project>

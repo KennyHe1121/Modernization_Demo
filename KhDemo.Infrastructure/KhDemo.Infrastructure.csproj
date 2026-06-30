@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <RootNamespace>KhDemo.Infrastructure</RootNamespace>
+        <AssemblyName>KhDemo.Infrastructure</AssemblyName>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\KhDemo.Application\KhDemo.Application.csproj"/>
+        <ProjectReference Include="..\KhDemo.Domain\KhDemo.Domain.csproj"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.0"/>
+        <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="10.0.9"/>
+        <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.9"/>
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.9"/>
+    </ItemGroup>
+
+</Project>

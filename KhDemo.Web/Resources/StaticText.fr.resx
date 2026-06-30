@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>2.0</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=10.0.0.0, Culture=neutral,
+            PublicKeyToken=b77a5c561934e089
+        </value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=10.0.0.0, Culture=neutral,
+            PublicKeyToken=b77a5c561934e089
+        </value>
+    </resheader>
+
+    <data name="NavHome" xml:space="preserve">
+    <value>Accueil</value>
+  </data>
+    <data name="NavCounter" xml:space="preserve">
+    <value>Compteur</value>
+  </data>
+    <data name="ClickMe" xml:space="preserve">
+    <value>Cliquez-moi</value>
+  </data>
+    <data name="HomeTitle" xml:space="preserve">
+    <value>Accueil</value>
+  </data>
+    <data name="HomeMessage" xml:space="preserve">
+    <value>La langue sélectionnée reste active sur toutes les pages.</value>
+  </data>
+    <data name="OpenCounter" xml:space="preserve">
+    <value>Ouvrir le compteur</value>
+  </data>
+    <data name="BackToHome" xml:space="preserve">
+    <value>Retour à l'accueil</value>
+  </data>
+</root>

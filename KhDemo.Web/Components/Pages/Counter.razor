@@ -1,0 +1,53 @@
+﻿@page "/counter"
+@using KhDemo.Application.Localization
+@using System.Globalization
+@inject ITranslationService TranslationService
+@inject NavigationManager NavigationManager
+
+<PageTitle>@_counterText</PageTitle>
+
+<h1>@_counterText</h1>
+
+<p role="status">@_currentCountText: @_currentCount</p>
+
+<div class="d-flex gap-2">
+    <button class="btn btn-primary" @onclick="IncrementCount">
+        @_clickMeText
+    </button>
+
+    <button class="btn btn-outline-secondary" @onclick="BackToHome">
+        @_backToHomeText
+    </button>
+</div>
+
+@code {
+    private int _currentCount;
+    private string _counterText = "Counter";
+    private string _currentCountText = "Current count";
+    private string _clickMeText = "Click me";
+    private string _backToHomeText = "Back to home";
+
+    protected override async Task OnInitializedAsync()
+    {
+        string culture = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
+
+        _counterText = await TranslationService.TranslateAsync("Counter", culture);
+
+        _currentCountText = await TranslationService.TranslateAsync("CurrentCount", culture);
+
+        _clickMeText = await TranslationService.TranslateAsync("ClickMe", culture);
+
+        _backToHomeText = await TranslationService.TranslateAsync("BackToHome", culture);
+    }
+
+    private void IncrementCount()
+    {
+        _currentCount++;
+    }
+
+    private void BackToHome()
+    {
+        NavigationManager.NavigateTo("/");
+    }
+
+}

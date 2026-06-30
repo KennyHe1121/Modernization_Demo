@@ -1,0 +1,38 @@
+﻿@page "/"
+@using KhDemo.Application.Localization
+@using System.Globalization
+@inject ITranslationService TranslationService
+@inject NavigationManager NavigationManager
+
+<PageTitle>@_pageTitle</PageTitle>
+
+<h1>@_pageTitle</h1>
+
+<p>@_pageMessage</p>
+
+<button class="btn btn-primary" @onclick="OpenCounter">
+    @_openCounterText
+</button>
+
+@code {
+    private string _pageTitle = "Home";
+    private string _pageMessage = "The selected language remains active across pages.";
+    private string _openCounterText = "Open counter";
+
+    protected override async Task OnInitializedAsync()
+    {
+        string culture = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
+
+        _pageTitle = await TranslationService.TranslateAsync("HomeTitle", culture);
+
+        _pageMessage = await TranslationService.TranslateAsync("HomeMessage", culture);
+
+        _openCounterText = await TranslationService.TranslateAsync("OpenCounter", culture);
+    }
+
+    private void OpenCounter()
+    {
+        NavigationManager.NavigateTo("/counter");
+    }
+
+}

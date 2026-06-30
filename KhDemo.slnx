@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path=".editorconfig" />
+  </Folder>
+  <Folder Name="/tools/" />
+  <Folder Name="/tools/accessibility/">
+    <File Path="tools/accessibility/accessibility.config.json" />
+  </Folder>
+  <Folder Name="/tools/accessibility/src/" />
+  <Project Path="KhDemo.Application/KhDemo.Application.csproj" />
+  <Project Path="KhDemo.Domain/KhDemo.Domain.csproj" />
+  <Project Path="KhDemo.Infrastructure/KhDemo.Infrastructure.csproj" />
+  <Project Path="KhDemo.Web/KhDemo.Web.csproj" Id="a1d65dd5-da47-4131-82de-0572c5ce2d4f" />
+</Solution>

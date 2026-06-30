@@ -1,0 +1,535 @@
+{
+  "generatedAt": "2026-06-25T19:22:15.851Z",
+  "summary": {
+    "violationOccurrences": 8,
+    "potentialViolationOccurrences": 75,
+    "uniqueViolations": 1,
+    "uniquePotentialViolations": 13,
+    "scans": 8,
+    "scanErrors": 1
+  },
+  "issues": [
+    {
+      "key": "aria_eventhandler_role_valid|violation|/html[1]/body[1]/div[1]/div[1]/div[1]|<div b-771tk8cafj=\"\" onclick=\"document.querySelector('.navbar-toggler').click()\" class=\"nav-scrollable\">|The <div> element with 'onclick' does not have a valid ARIA role specified",
+      "ruleId": "aria_eventhandler_role_valid",
+      "level": "violation",
+      "message": "The <div> element with 'onclick' does not have a valid ARIA role specified",
+      "domPath": "/html[1]/body[1]/div[1]/div[1]/div[1]",
+      "ariaPath": "/document[1]",
+      "snippet": "<div b-771tk8cafj=\"\" onclick=\"document.querySelector('.navbar-toggler').click()\" class=\"nav-scrollable\">",
+      "help": "https://able.ibm.com/rules/archives/2026.05.19/doc/en-US/aria_eventhandler_role_valid.html#%7B%22message%22%3A%22The%20%3Cdiv%3E%20element%20with%20'onclick'%20does%20not%20have%20a%20valid%20ARIA%20role%20specified%22%2C%22snippet%22%3A%22%3Cdiv%20b-771tk8cafj%3D%5C%22%5C%22%20onclick%3D%5C%22document.querySelector('.navbar-toggler').click()%5C%22%20class%3D%5C%22nav-scrollable%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22FAIL%22%5D%2C%22reasonId%22%3A%22Fail_1%22%2C%22ruleId%22%3A%22aria_eventhandler_role_valid%22%2C%22msgArgs%22%3A%5B%22div%22%2C%22onclick%22%5D%7D",
+      "sources": [
+        {
+          "label": "level1-home",
+          "level": "level1"
+        },
+        {
+          "label": "level1-counter",
+          "level": "level1"
+        },
+        {
+          "label": "level2-chromium-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter-after-click",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter-after-click",
+          "level": "level2"
+        }
+      ],
+      "occurrenceCount": 8
+    },
+    {
+      "key": "form_submit_button_exists|potentialviolation|/html[1]/body[1]/div[1]/main[1]/div[1]/form[1]|<form b-4ipuo7ylet=\"\" action=\"/culture\" method=\"post\">|Verify the <form> element has a submit button or an image button",
+      "ruleId": "form_submit_button_exists",
+      "level": "potentialviolation",
+      "message": "Verify the <form> element has a submit button or an image button",
+      "domPath": "/html[1]/body[1]/div[1]/main[1]/div[1]/form[1]",
+      "ariaPath": "/document[1]/main[1]/form[1]",
+      "snippet": "<form b-4ipuo7ylet=\"\" action=\"/culture\" method=\"post\">",
+      "help": "https://able.ibm.com/rules/archives/2026.05.19/doc/en-US/form_submit_button_exists.html#%7B%22message%22%3A%22Verify%20the%20%3Cform%3E%20element%20has%20a%20submit%20button%20or%20an%20image%20button%22%2C%22snippet%22%3A%22%3Cform%20b-4ipuo7ylet%3D%5C%22%5C%22%20action%3D%5C%22%2Fculture%5C%22%20method%3D%5C%22post%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22form_submit_button_exists%22%2C%22msgArgs%22%3A%5B%5D%7D",
+      "sources": [
+        {
+          "label": "level1-home",
+          "level": "level1"
+        },
+        {
+          "label": "level1-counter",
+          "level": "level1"
+        },
+        {
+          "label": "level2-chromium-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter-after-click",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter-after-click",
+          "level": "level2"
+        }
+      ],
+      "occurrenceCount": 8
+    },
+    {
+      "key": "input_label_visible|potentialviolation|/html[1]/body[1]/div[1]/main[1]/div[1]/form[1]/select[1]|<select b-4ipuo7ylet=\"\" onchange=\"this.form.requestSubmit()\" aria-label=\"Language\" class=\"form-select form-select-sm w-auto\" name=\"Culture\" id=\"language-select\">|The input element does not have an associated visible label",
+      "ruleId": "input_label_visible",
+      "level": "potentialviolation",
+      "message": "The input element does not have an associated visible label",
+      "domPath": "/html[1]/body[1]/div[1]/main[1]/div[1]/form[1]/select[1]",
+      "ariaPath": "/document[1]/main[1]/form[1]/combobox[1]",
+      "snippet": "<select b-4ipuo7ylet=\"\" onchange=\"this.form.requestSubmit()\" aria-label=\"Language\" class=\"form-select form-select-sm w-auto\" name=\"Culture\" id=\"language-select\">",
+      "help": "https://able.ibm.com/rules/archives/2026.05.19/doc/en-US/input_label_visible.html#%7B%22message%22%3A%22The%20input%20element%20does%20not%20have%20an%20associated%20visible%20label%22%2C%22snippet%22%3A%22%3Cselect%20b-4ipuo7ylet%3D%5C%22%5C%22%20onchange%3D%5C%22this.form.requestSubmit()%5C%22%20aria-label%3D%5C%22Language%5C%22%20class%3D%5C%22form-select%20form-select-sm%20w-auto%5C%22%20name%3D%5C%22Culture%5C%22%20id%3D%5C%22language-select%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_no_label%22%2C%22ruleId%22%3A%22input_label_visible%22%2C%22msgArgs%22%3A%5B%5D%7D",
+      "sources": [
+        {
+          "label": "level1-home",
+          "level": "level1"
+        },
+        {
+          "label": "level1-counter",
+          "level": "level1"
+        },
+        {
+          "label": "level2-chromium-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter-after-click",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter-after-click",
+          "level": "level2"
+        }
+      ],
+      "occurrenceCount": 8
+    },
+    {
+      "key": "input_onchange_review|potentialviolation|/html[1]/body[1]/div[1]/main[1]/div[1]/form[1]/select[1]|<select b-4ipuo7ylet=\"\" onchange=\"this.form.requestSubmit()\" aria-label=\"Language\" class=\"form-select form-select-sm w-auto\" name=\"Culture\" id=\"language-select\">|Confirm that the user is advised if, due to a change of element value, a form automatically submits, a new window opens, or a change in focus occurs",
+      "ruleId": "input_onchange_review",
+      "level": "potentialviolation",
+      "message": "Confirm that the user is advised if, due to a change of element value, a form automatically submits, a new window opens, or a change in focus occurs",
+      "domPath": "/html[1]/body[1]/div[1]/main[1]/div[1]/form[1]/select[1]",
+      "ariaPath": "/document[1]/main[1]/form[1]/combobox[1]",
+      "snippet": "<select b-4ipuo7ylet=\"\" onchange=\"this.form.requestSubmit()\" aria-label=\"Language\" class=\"form-select form-select-sm w-auto\" name=\"Culture\" id=\"language-select\">",
+      "help": "https://able.ibm.com/rules/archives/2026.05.19/doc/en-US/input_onchange_review.html#%7B%22message%22%3A%22Confirm%20that%20the%20user%20is%20advised%20if%2C%20due%20to%20a%20change%20of%20element%20value%2C%20a%20form%20automatically%20submits%2C%20a%20new%20window%20opens%2C%20or%20a%20change%20in%20focus%20occurs%22%2C%22snippet%22%3A%22%3Cselect%20b-4ipuo7ylet%3D%5C%22%5C%22%20onchange%3D%5C%22this.form.requestSubmit()%5C%22%20aria-label%3D%5C%22Language%5C%22%20class%3D%5C%22form-select%20form-select-sm%20w-auto%5C%22%20name%3D%5C%22Culture%5C%22%20id%3D%5C%22language-select%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_warning%22%2C%22ruleId%22%3A%22input_onchange_review%22%2C%22msgArgs%22%3A%5B%5D%7D",
+      "sources": [
+        {
+          "label": "level1-home",
+          "level": "level1"
+        },
+        {
+          "label": "level1-counter",
+          "level": "level1"
+        },
+        {
+          "label": "level2-chromium-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter-after-click",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter-after-click",
+          "level": "level2"
+        }
+      ],
+      "occurrenceCount": 8
+    },
+    {
+      "key": "script_select_review|potentialviolation|/html[1]/body[1]/div[1]/main[1]/div[1]/form[1]/select[1]|<select b-4ipuo7ylet=\"\" onchange=\"this.form.requestSubmit()\" aria-label=\"Language\" class=\"form-select form-select-sm w-auto\" name=\"Culture\" id=\"language-select\">|Verify that no change of context or action occurs when selection options in this component receive focus",
+      "ruleId": "script_select_review",
+      "level": "potentialviolation",
+      "message": "Verify that no change of context or action occurs when selection options in this component receive focus",
+      "domPath": "/html[1]/body[1]/div[1]/main[1]/div[1]/form[1]/select[1]",
+      "ariaPath": "/document[1]/main[1]/form[1]/combobox[1]",
+      "snippet": "<select b-4ipuo7ylet=\"\" onchange=\"this.form.requestSubmit()\" aria-label=\"Language\" class=\"form-select form-select-sm w-auto\" name=\"Culture\" id=\"language-select\">",
+      "help": "https://able.ibm.com/rules/archives/2026.05.19/doc/en-US/script_select_review.html#%7B%22message%22%3A%22Verify%20that%20no%20change%20of%20context%20or%20action%20occurs%20when%20selection%20options%20in%20this%20component%20receive%20focus%22%2C%22snippet%22%3A%22%3Cselect%20b-4ipuo7ylet%3D%5C%22%5C%22%20onchange%3D%5C%22this.form.requestSubmit()%5C%22%20aria-label%3D%5C%22Language%5C%22%20class%3D%5C%22form-select%20form-select-sm%20w-auto%5C%22%20name%3D%5C%22Culture%5C%22%20id%3D%5C%22language-select%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22script_select_review%22%2C%22msgArgs%22%3A%5B%5D%7D",
+      "sources": [
+        {
+          "label": "level1-home",
+          "level": "level1"
+        },
+        {
+          "label": "level1-counter",
+          "level": "level1"
+        },
+        {
+          "label": "level2-chromium-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter-after-click",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter-after-click",
+          "level": "level2"
+        }
+      ],
+      "occurrenceCount": 8
+    },
+    {
+      "key": "style_color_misuse|potentialviolation|/html[1]/head[1]/link[1]|<link href=\"lib/bootstrap/dist/css/bootstrap.min.46ein0sx1k.css\" rel=\"stylesheet\">|Verify color is not used as the only visual means of conveying information",
+      "ruleId": "style_color_misuse",
+      "level": "potentialviolation",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "domPath": "/html[1]/head[1]/link[1]",
+      "ariaPath": "/document[1]",
+      "snippet": "<link href=\"lib/bootstrap/dist/css/bootstrap.min.46ein0sx1k.css\" rel=\"stylesheet\">",
+      "help": "https://able.ibm.com/rules/archives/2026.05.19/doc/en-US/style_color_misuse.html#%7B%22message%22%3A%22Verify%20color%20is%20not%20used%20as%20the%20only%20visual%20means%20of%20conveying%20information%22%2C%22snippet%22%3A%22%3Clink%20href%3D%5C%22lib%2Fbootstrap%2Fdist%2Fcss%2Fbootstrap.min.46ein0sx1k.css%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_color_misuse%22%2C%22msgArgs%22%3A%5B%5D%7D",
+      "sources": [
+        {
+          "label": "level1-home",
+          "level": "level1"
+        },
+        {
+          "label": "level1-counter",
+          "level": "level1"
+        },
+        {
+          "label": "level2-chromium-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter-after-click",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter-after-click",
+          "level": "level2"
+        }
+      ],
+      "occurrenceCount": 8
+    },
+    {
+      "key": "style_focus_visible|potentialviolation|/html[1]/body[1]/div[1]/div[1]/div[1]/nav[1]/div[1]/a[1]|<a aria-current=\"page\" class=\"nav-link active\" href=\"\">|Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "ruleId": "style_focus_visible",
+      "level": "potentialviolation",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "domPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/nav[1]/div[1]/a[1]",
+      "ariaPath": "/document[1]/navigation[2]/link[1]",
+      "snippet": "<a aria-current=\"page\" class=\"nav-link active\" href=\"\">",
+      "help": "https://able.ibm.com/rules/archives/2026.05.19/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20aria-current%3D%5C%22page%5C%22%20class%3D%5C%22nav-link%20active%5C%22%20href%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D",
+      "sources": [
+        {
+          "label": "level1-home",
+          "level": "level1"
+        },
+        {
+          "label": "level2-chromium-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-home",
+          "level": "level2"
+        }
+      ],
+      "occurrenceCount": 3
+    },
+    {
+      "key": "style_focus_visible|potentialviolation|/html[1]/body[1]/div[1]/div[1]/div[1]/nav[1]/div[1]/a[1]|<a class=\"nav-link\" href=\"\">|Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "ruleId": "style_focus_visible",
+      "level": "potentialviolation",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "domPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/nav[1]/div[1]/a[1]",
+      "ariaPath": "/document[1]/navigation[2]/link[1]",
+      "snippet": "<a class=\"nav-link\" href=\"\">",
+      "help": "https://able.ibm.com/rules/archives/2026.05.19/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22nav-link%5C%22%20href%3D%5C%22%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D",
+      "sources": [
+        {
+          "label": "level1-counter",
+          "level": "level1"
+        },
+        {
+          "label": "level2-chromium-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter-after-click",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter-after-click",
+          "level": "level2"
+        }
+      ],
+      "occurrenceCount": 5
+    },
+    {
+      "key": "style_focus_visible|potentialviolation|/html[1]/body[1]/div[1]/div[1]/div[1]/nav[1]/div[2]/a[1]|<a class=\"nav-link\" href=\"counter\">|Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "ruleId": "style_focus_visible",
+      "level": "potentialviolation",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "domPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/nav[1]/div[2]/a[1]",
+      "ariaPath": "/document[1]/navigation[2]/link[2]",
+      "snippet": "<a class=\"nav-link\" href=\"counter\">",
+      "help": "https://able.ibm.com/rules/archives/2026.05.19/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20class%3D%5C%22nav-link%5C%22%20href%3D%5C%22counter%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D",
+      "sources": [
+        {
+          "label": "level1-home",
+          "level": "level1"
+        },
+        {
+          "label": "level2-chromium-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-home",
+          "level": "level2"
+        }
+      ],
+      "occurrenceCount": 3
+    },
+    {
+      "key": "style_focus_visible|potentialviolation|/html[1]/body[1]/div[1]/div[1]/div[1]/nav[1]/div[2]/a[1]|<a aria-current=\"page\" class=\"nav-link active\" href=\"counter\">|Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "ruleId": "style_focus_visible",
+      "level": "potentialviolation",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "domPath": "/html[1]/body[1]/div[1]/div[1]/div[1]/nav[1]/div[2]/a[1]",
+      "ariaPath": "/document[1]/navigation[2]/link[2]",
+      "snippet": "<a aria-current=\"page\" class=\"nav-link active\" href=\"counter\">",
+      "help": "https://able.ibm.com/rules/archives/2026.05.19/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Ca%20aria-current%3D%5C%22page%5C%22%20class%3D%5C%22nav-link%20active%5C%22%20href%3D%5C%22counter%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D",
+      "sources": [
+        {
+          "label": "level1-counter",
+          "level": "level1"
+        },
+        {
+          "label": "level2-chromium-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter-after-click",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter-after-click",
+          "level": "level2"
+        }
+      ],
+      "occurrenceCount": 5
+    },
+    {
+      "key": "style_focus_visible|potentialviolation|/html[1]/body[1]/div[1]/main[1]/article[1]/button[1]|<button class=\"btn btn-primary\">|Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "ruleId": "style_focus_visible",
+      "level": "potentialviolation",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "domPath": "/html[1]/body[1]/div[1]/main[1]/article[1]/button[1]",
+      "ariaPath": "/document[1]/main[1]/article[1]/button[1]",
+      "snippet": "<button class=\"btn btn-primary\">",
+      "help": "https://able.ibm.com/rules/archives/2026.05.19/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22btn%20btn-primary%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D",
+      "sources": [
+        {
+          "label": "level1-home",
+          "level": "level1"
+        },
+        {
+          "label": "level2-chromium-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-home",
+          "level": "level2"
+        }
+      ],
+      "occurrenceCount": 3
+    },
+    {
+      "key": "style_focus_visible|potentialviolation|/html[1]/body[1]/div[1]/main[1]/article[1]/div[1]/button[1]|<button class=\"btn btn-primary\">|Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "ruleId": "style_focus_visible",
+      "level": "potentialviolation",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "domPath": "/html[1]/body[1]/div[1]/main[1]/article[1]/div[1]/button[1]",
+      "ariaPath": "/document[1]/main[1]/article[1]/button[1]",
+      "snippet": "<button class=\"btn btn-primary\">",
+      "help": "https://able.ibm.com/rules/archives/2026.05.19/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22btn%20btn-primary%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D",
+      "sources": [
+        {
+          "label": "level1-counter",
+          "level": "level1"
+        },
+        {
+          "label": "level2-chromium-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter",
+          "level": "level2"
+        }
+      ],
+      "occurrenceCount": 3
+    },
+    {
+      "key": "style_focus_visible|potentialviolation|/html[1]/body[1]/div[1]/main[1]/article[1]/div[1]/button[2]|<button class=\"btn btn-outline-secondary\">|Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "ruleId": "style_focus_visible",
+      "level": "potentialviolation",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "domPath": "/html[1]/body[1]/div[1]/main[1]/article[1]/div[1]/button[2]",
+      "ariaPath": "/document[1]/main[1]/article[1]/button[2]",
+      "snippet": "<button class=\"btn btn-outline-secondary\">",
+      "help": "https://able.ibm.com/rules/archives/2026.05.19/doc/en-US/style_focus_visible.html#%7B%22message%22%3A%22Check%20the%20keyboard%20focus%20indicator%20is%20visible%20when%20using%20CSS%20declaration%20for%20'border'%20or%20'outline'%22%2C%22snippet%22%3A%22%3Cbutton%20class%3D%5C%22btn%20btn-outline-secondary%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22potential_focus_not_visible%22%2C%22ruleId%22%3A%22style_focus_visible%22%2C%22msgArgs%22%3A%5B%5D%7D",
+      "sources": [
+        {
+          "label": "level1-counter",
+          "level": "level1"
+        },
+        {
+          "label": "level2-chromium-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter-after-click",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter-after-click",
+          "level": "level2"
+        }
+      ],
+      "occurrenceCount": 5
+    },
+    {
+      "key": "style_viewport_resizable|potentialviolation|/html[1]/head[1]/link[1]|<link href=\"lib/bootstrap/dist/css/bootstrap.min.46ein0sx1k.css\" rel=\"stylesheet\">|Verify that text sized using viewport units can be resized up to 200%",
+      "ruleId": "style_viewport_resizable",
+      "level": "potentialviolation",
+      "message": "Verify that text sized using viewport units can be resized up to 200%",
+      "domPath": "/html[1]/head[1]/link[1]",
+      "ariaPath": "/document[1]",
+      "snippet": "<link href=\"lib/bootstrap/dist/css/bootstrap.min.46ein0sx1k.css\" rel=\"stylesheet\">",
+      "help": "https://able.ibm.com/rules/archives/2026.05.19/doc/en-US/style_viewport_resizable.html#%7B%22message%22%3A%22Verify%20that%20text%20sized%20using%20viewport%20units%20can%20be%20resized%20up%20to%20200%25%22%2C%22snippet%22%3A%22%3Clink%20href%3D%5C%22lib%2Fbootstrap%2Fdist%2Fcss%2Fbootstrap.min.46ein0sx1k.css%5C%22%20rel%3D%5C%22stylesheet%5C%22%3E%22%2C%22value%22%3A%5B%22VIOLATION%22%2C%22POTENTIAL%22%5D%2C%22reasonId%22%3A%22Potential_1%22%2C%22ruleId%22%3A%22style_viewport_resizable%22%2C%22msgArgs%22%3A%5B%5D%7D",
+      "sources": [
+        {
+          "label": "level1-home",
+          "level": "level1"
+        },
+        {
+          "label": "level1-counter",
+          "level": "level1"
+        },
+        {
+          "label": "level2-chromium-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-chromium-counter-after-click",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-home",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter",
+          "level": "level2"
+        },
+        {
+          "label": "level2-edge-counter-after-click",
+          "level": "level2"
+        }
+      ],
+      "occurrenceCount": 8
+    }
+  ],
+  "errors": [
+    {
+      "label": "level2-firefox-browser-launch",
+      "level": "level2",
+      "message": "browserType.launch: Executable doesn't exist at C:\\Users\\kenny.he\\AppData\\Local\\ms-playwright\\firefox-1532\\firefox\\firefox.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
+      "stack": "browserType.launch: Executable doesn't exist at C:\\Users\\kenny.he\\AppData\\Local\\ms-playwright\\firefox-1532\\firefox\\firefox.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝\n    at launchConfiguredBrowser (E:\\KhDemo\\tools\\accessibility\\src\\run-accessibility.ts:228:45)\n    at scanBrowserLevel2 (E:\\KhDemo\\tools\\accessibility\\src\\run-accessibility.ts:161:27)\n    at scanLevel2 (E:\\KhDemo\\tools\\accessibility\\src\\run-accessibility.ts:147:48)\n    at async runAllScans (E:\\KhDemo\\tools\\accessibility\\src\\run-accessibility.ts:256:38)\n    at async main (E:\\KhDemo\\tools\\accessibility\\src\\run-accessibility.ts:269:33)"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+﻿@using System.Globalization
+@inherits LayoutComponentBase
+@inject NavigationManager NavigationManager
+
+<div class="page">
+    <div class="sidebar">
+        <NavMenu/>
+    </div>
+
+    <main>
+        <div class="top-row px-4">
+            <form method="post" action="/culture">
+                <AntiforgeryToken/>
+
+                <input type="hidden"
+                       name="ReturnUrl"
+                       value="@ReturnUrl"/>
+
+                <label class="visually-hidden"
+                       for="language-select">
+                    Language
+                </label>
+
+                <select id="language-select"
+                        name="Culture"
+                        class="form-select form-select-sm w-auto"
+                        aria-label="Language"
+                        onchange="this.form.requestSubmit()">
+                    <option value="en" selected="@(SelectedCulture == "en")">English</option>
+                    <option value="fr" selected="@(SelectedCulture == "fr")">French</option>
+                    <option value="zh" selected="@(SelectedCulture == "zh")">Chinese</option>
+                </select>
+            </form>
+        </div>
+
+        <article class="content px-4">
+            @Body
+        </article>
+    </main>
+</div>
+
+<div id="blazor-error-ui" data-nosnippet>
+    An unhandled error has occurred.
+    <a href="." class="reload">Reload</a>
+    <span class="dismiss">🗙</span>
+</div>
+
+@code {
+
+    private static string SelectedCulture =>
+        CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
+
+    private string ReturnUrl =>
+        NavigationManager.ToAbsoluteUri(NavigationManager.Uri).AbsolutePath;
+
+}
