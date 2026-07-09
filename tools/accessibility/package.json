@@ -1,18 +1,18 @@
 {
-  "name": "khdemo-accessibility",
-  "private": true,
-  "version": "0.1.0",
-  "description": "IBM Equal Access accessibility scans for KhDemo.",
-  "scripts": {
-    "accessibility:level2": "playwright test",
-    "accessibility:combined": "tsx src/run-accessibility.ts",
-    "accessibility": "npm run accessibility:combined"
-  },
-  "devDependencies": {
-    "@playwright/test": "^1.58.2",
-    "@types/node": "^24.0.0",
-    "accessibility-checker": "^3.1.74",
-    "tsx": "^4.20.0",
-    "typescript": "^6.0.3"
-  }
+    "name": "khdemo-accessibility",
+    "private": true,
+    "version": "0.1.0",
+    "description": "IBM Equal Access accessibility scans for KhDemo.",
+    "scripts": {
+        "accessibility:level2": "playwright test",
+        "accessibility:combined": "tsx src/run-accessibility.ts",
+        "accessibility": "npm run accessibility:combined"
+    },
+    "devDependencies": {
+        "@playwright/test": "^1.58.2",
+        "@types/node": "^24.0.0",
+        "accessibility-checker": "^3.1.74",
+        "tsx": "^4.20.0",
+        "typescript": "^6.0.3"
+    }
 }
